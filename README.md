@@ -135,7 +135,6 @@ The project may include generated model outputs, figures, or saved artifacts in 
 
 ## Full Paper
 
-The full written report explains the mathematical derivation, implementation details, evaluation, and limitations of the project:
-
-[Soccer Modeling Independent Study](paper/Soccer_Modeling_Independent_Study.pdf)
+The full written report explains the mathematical derivation, implementation details, evaluation, and limitations of the project: 
+Soccer modeling.docx
 
