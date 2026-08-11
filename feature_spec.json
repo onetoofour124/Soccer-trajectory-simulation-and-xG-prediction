@@ -1,0 +1,26 @@
+{
+  "num": [
+    "distance",
+    "angle",
+    "x",
+    "y_abs",
+    "gk_dist",
+    "gk_to_goal_dist",
+    "nearest_def_dist",
+    "n_def_3m",
+    "n_def_in_triangle",
+    "pass_length",
+    "shot_seconds_in_possession"
+  ],
+  "cat": [
+    "body_part",
+    "shot_type",
+    "technique",
+    "pass_height",
+    "pass_cross",
+    "pass_through_ball",
+    "pass_cutback",
+    "first_time",
+    "under_pressure"
+  ]
+}
